@@ -6,7 +6,7 @@ Aplicație de consolă în C# (.NET 8) pentru gestionarea înscrierilor la probe
 
  
 
-## Echipa 16 — Grupa B22
+## Echipa 16 — Grupa 5.1
 
 * **Todor Marius Fabian**
 
